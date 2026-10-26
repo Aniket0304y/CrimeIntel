@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+!.env.example
+backend/uploads/evidence/*
+!backend/uploads/evidence/.gitkeep
+ml-service/venv/
+ml-service/models/artifacts/*
+!ml-service/models/artifacts/.gitkeep
+ml-service/data/*.csv
+ml-service/evaluation/results.json
+frontend/dist/
+*.log
